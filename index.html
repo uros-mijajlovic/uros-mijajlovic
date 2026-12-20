@@ -51,6 +51,7 @@
             color: #888;
             margin-bottom: 40px;
             font-weight: 400;
+            text-wrap: balance;
         }
         
         .email-btn {
@@ -64,13 +65,27 @@
             transition: transform 0.2s ease, opacity 0.2s ease;
         }
         
+        .email-btn.outline {
+            background: transparent;
+            color: #fff;
+            box-shadow: inset 0 0 0 1px #444;
+        }
+
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            padding-top: 40px;
+            border-top: 1px solid #222;
+        }
+
         .email-btn:hover {
             transform: translateY(-2px);
             opacity: 0.9;
         }
         
         .experience {
-            margin-top: 64px;
+            margin-top: 56px;
             text-align: left;
         }
 
@@ -170,12 +185,10 @@
 </head>
 <body>
     <div class="container">
-        <img src="pfp.jpeg" alt="Uros Mijajlovic" class="profile-img">
+        <img src="pfp.jpeg?v=2" alt="Uros Mijajlovic" class="profile-img">
         
         <h1 class="name">Uroš Mijajlović</h1>
-        <p class="title">Looking for new opportunities</p>
-        
-        <a href="mailto:urosmijajlovic@gmail.com" class="email-btn">Email me</a>
+        <p class="title">I make consumer apps go viral.<br>1.7m users, 1B+ views. Now building the next one.</p>
 
         <section class="experience">
             <h2>Experience</h2>
@@ -234,6 +247,11 @@
                 </div>
             </article>
         </section>
+
+        <div class="links">
+            <a href="mailto:urosmijajlovic@gmail.com" class="email-btn">Email me</a>
+            <a href="https://www.linkedin.com/in/uros-mijajlovic" class="email-btn outline">LinkedIn</a>
+        </div>
     </div>
 </body>
 </html>
