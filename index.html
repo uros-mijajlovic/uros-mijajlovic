@@ -69,6 +69,98 @@
             opacity: 0.9;
         }
         
+        .experience {
+            margin-top: 64px;
+            text-align: left;
+        }
+
+        .experience h2 {
+            font-size: 22px;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .role {
+            display: flex;
+            gap: 16px;
+            padding: 20px 0;
+            border-top: 1px solid #222;
+        }
+
+        .role > div:last-child {
+            min-width: 0;
+        }
+
+        .logo {
+            flex: 0 0 48px;
+            height: 48px;
+            border-radius: 10px;
+            overflow: hidden;
+            display: grid;
+            place-items: center;
+        }
+
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .logo.round {
+            border-radius: 50%;
+            box-shadow: 0 0 0 1px #333;
+        }
+
+        .logo.emoji {
+            font-size: 32px;
+            line-height: 1;
+        }
+
+        .logo.ms svg {
+            width: 32px;
+        }
+
+        .role h3 {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .role p, .role li {
+            font-size: 15px;
+        }
+
+        .role a {
+            color: inherit;
+            text-decoration-color: #555;
+            text-underline-offset: 3px;
+        }
+
+        .role .dates {
+            color: #888;
+            font-size: 14px;
+        }
+
+        .role .desc, .role ul {
+            margin-top: 8px;
+        }
+
+        .role .desc + ul {
+            margin-top: 0;
+        }
+
+        .role li {
+            list-style: none;
+            position: relative;
+            padding-left: 16px;
+        }
+
+        .role li::before {
+            content: ">";
+            position: absolute;
+            left: 0;
+            color: #888;
+        }
+
         @media (max-width: 600px) {
             .name {
                 font-size: 32px;
@@ -84,6 +176,64 @@
         <p class="title">Looking for new opportunities</p>
         
         <a href="mailto:urosmijajlovic@gmail.com" class="email-btn">Email me</a>
+
+        <section class="experience">
+            <h2>Experience</h2>
+            <article class="role">
+                <div class="logo round"><img src="experience/stealth.svg" alt=""></div>
+                <div>
+                    <h3>Co-Founder</h3>
+                    <p class="company">Stealth Startup</p>
+                    <p class="dates">Nov 2026 – Present</p>
+                    <p class="desc">Consumer app, aiming for $20m ARR</p>
+                </div>
+            </article>
+            <article class="role">
+                <div class="logo"><img src="experience/enroad.jpg" alt=""></div>
+                <div>
+                    <h3>Co-Founder</h3>
+                    <p class="company"><a href="https://enroad.app">Enroad – Drive Tracker</a></p>
+                    <p class="dates">Jan 2026 – Dec 2026</p>
+                    <p class="desc">1m users, $2m revenue</p>
+                </div>
+            </article>
+            <article class="role">
+                <div class="logo"><img src="experience/chatrecap.jpg" alt=""></div>
+                <div>
+                    <h3>Founder</h3>
+                    <p class="company"><a href="https://apps.apple.com/us/app/id6738325645">ChatRecap AI</a></p>
+                    <p class="dates">Jan 2025 – Dec 2025</p>
+                    <p class="desc">700k users, $200k revenue</p>
+                </div>
+            </article>
+            <article class="role">
+                <div class="logo emoji">🚀</div>
+                <div>
+                    <h3>Founder</h3>
+                    <p class="company">Various Startups</p>
+                    <p class="dates">Jan 2019 – Dec 2025</p>
+                    <p class="desc">Random ventures</p>
+                    <ul>
+                        <li>Automated a Reddit → TikTok content machine before GenAI: 60m views, 6m likes in 1 month (2022)</li>
+                        <li>Bought 100+ pairs of limited sneakers by exploiting retailer checkouts</li>
+                        <li>Exploited 8 online game competitions, won every grand prize</li>
+                        <li>Found zero-day vulnerabilities in 3 Serbian national systems</li>
+                    </ul>
+                </div>
+            </article>
+            <article class="role">
+                <div class="logo ms"><svg viewBox="0 0 23 23" aria-hidden="true"><rect width="11" height="11" fill="#f25022"/><rect x="12" width="11" height="11" fill="#7fba00"/><rect y="12" width="11" height="11" fill="#00a4ef"/><rect x="12" y="12" width="11" height="11" fill="#ffb900"/></svg></div>
+                <div>
+                    <h3>Software Engineer Intern (2x)</h3>
+                    <p class="company">Microsoft</p>
+                    <p class="dates">Nov 2022 – Jul 2024</p>
+                    <ul>
+                        <li>Azure: black-box reverse-engineered the Hyper-V CPU scheduler (2022)</li>
+                        <li>SQL Server: researched recovering databases by running the transaction log backwards (2024)</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
     </div>
 </body>
 </html>
